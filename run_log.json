@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-09T12:57:37",
-      "status": "ok",
-      "video_id": "MdLBwO0heCk",
-      "title": "Russell Brand Mumbles 'Are You OK?' to Wife in Court #shorts #russellbrand"
-    },
-    {
       "ts": "2026-11-10T00:31:24",
       "status": "ok",
       "video_id": "fuaH9NW-jGA",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "CXPlXRBPXWM",
       "title": "The Killers' Singer Fights 40% Survival Odds Welcomes Baby! #shorts #thekillers"
+    },
+    {
+      "ts": "2026-11-28T22:39:47",
+      "status": "ok",
+      "video_id": "H0nKprJsnC8",
+      "title": "Kelly Osbourne: 'I was dead inside' after weight loss #shorts #kellyosbourne"
     }
   ]
 }
