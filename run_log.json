@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-10T00:31:24",
-      "status": "ok",
-      "video_id": "fuaH9NW-jGA",
-      "title": "Mike, Fox Meteorologist Battles MS – Recovery Takes Months #shorts #formerfox"
-    },
-    {
       "ts": "2026-11-10T22:06:17",
       "status": "ok",
       "video_id": "NDfd-LygRnw",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "H0nKprJsnC8",
       "title": "Kelly Osbourne: 'I was dead inside' after weight loss #shorts #kellyosbourne"
+    },
+    {
+      "ts": "2026-11-29T22:58:03",
+      "status": "ok",
+      "video_id": "whHv3Q8Uyjo",
+      "title": "Unpaid Crew After 'Live 2 Die' Shutdown—Months Still Owed! #shorts #Hollywood"
     }
   ]
 }
