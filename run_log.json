@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-10T22:06:17",
-      "status": "ok",
-      "video_id": "NDfd-LygRnw",
-      "title": "Britney Spears' 20‑Year Secret Project Revealed Soon! #shorts #britneyspears"
-    },
-    {
       "ts": "2026-11-11T23:15:40",
       "status": "ok",
       "video_id": "OwqSEFrE3LE",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "whHv3Q8Uyjo",
       "title": "Unpaid Crew After 'Live 2 Die' Shutdown—Months Still Owed! #shorts #Hollywood"
+    },
+    {
+      "ts": "2026-12-01T07:32:27",
+      "status": "ok",
+      "video_id": "c7WjmPAuSZ0",
+      "title": "JoJo Siwa’s holiday post after split with Chris Hughes 🌟 #shorts #jojosiwa"
     }
   ]
 }
