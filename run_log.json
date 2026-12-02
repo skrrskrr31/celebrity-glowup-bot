@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-11T23:15:40",
-      "status": "ok",
-      "video_id": "OwqSEFrE3LE",
-      "title": "Pete Davidson’s $200K Tattoo Removal: The Brutal Aftermath #shorts #petedavidson"
-    },
-    {
       "ts": "2026-11-12T22:31:46",
       "status": "ok",
       "video_id": "B-NtIPSLToA",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "c7WjmPAuSZ0",
       "title": "JoJo Siwa’s holiday post after split with Chris Hughes 🌟 #shorts #jojosiwa"
+    },
+    {
+      "ts": "2026-12-02T14:20:39",
+      "status": "ok",
+      "video_id": "VVkpShRU4u8",
+      "title": "Carey Hart’s Raya Leak Sparks Pink’s ‘Love’ Message! #shorts #careyhartsraya"
     }
   ]
 }
