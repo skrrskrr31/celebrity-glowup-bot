@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-12T22:31:46",
-      "status": "ok",
-      "video_id": "B-NtIPSLToA",
-      "title": "Russell Brand Hit with 6 New Abuse Claims – Details #shorts #russellbrand"
-    },
-    {
       "ts": "2026-11-13T22:19:42",
       "status": "ok",
       "video_id": "8MBUvQ6VuiI",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "VVkpShRU4u8",
       "title": "Carey Hart’s Raya Leak Sparks Pink’s ‘Love’ Message! #shorts #careyhartsraya"
+    },
+    {
+      "ts": "2026-12-03T18:35:23",
+      "status": "ok",
+      "video_id": "a191vDqiRPw",
+      "title": "Carey Hart’s Raya Profile Shocked Pink! #shorts #celebrity #careyhartsraya"
     }
   ]
 }
