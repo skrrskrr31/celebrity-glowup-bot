@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-13T22:19:42",
-      "status": "ok",
-      "video_id": "8MBUvQ6VuiI",
-      "title": "Meghan Markle’s dad gets love letter from Filipina lover #shorts #meghanmarkles"
-    },
-    {
       "ts": "2026-11-14T21:02:35",
       "status": "ok",
       "video_id": "mDradbSSgUg",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "a191vDqiRPw",
       "title": "Carey Hart’s Raya Profile Shocked Pink! #shorts #celebrity #careyhartsraya"
+    },
+    {
+      "ts": "2026-12-04T23:37:38",
+      "status": "ok",
+      "video_id": "jJjvd7lt7Oo",
+      "title": "First Sight’s Train‑Wreck: Near‑Fatal Crash & Hearts 😱 #shorts #firstsight"
     }
   ]
 }
