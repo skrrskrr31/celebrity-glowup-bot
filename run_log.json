@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-14T21:02:35",
-      "status": "ok",
-      "video_id": "mDradbSSgUg",
-      "title": "Russell Brand’s Accuser Speaks Out – Her 16 Year Old Story #shorts #russellbrand"
-    },
-    {
       "ts": "2026-11-15T21:26:16",
       "status": "ok",
       "video_id": "O5XUzAuLG90",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "jJjvd7lt7Oo",
       "title": "First Sight’s Train‑Wreck: Near‑Fatal Crash & Hearts 😱 #shorts #firstsight"
+    },
+    {
+      "ts": "2026-12-05T22:54:34",
+      "status": "ok",
+      "video_id": "DcZUFsbSH08",
+      "title": "Emma Watson Spotted Kissing a Stranger at Spa – Who Is He? #shorts #emmawatson"
     }
   ]
 }
