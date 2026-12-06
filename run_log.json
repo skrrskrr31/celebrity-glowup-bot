@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-15T21:26:16",
-      "status": "ok",
-      "video_id": "O5XUzAuLG90",
-      "title": "Kai Trump Spills Secrets on Mom's Tiger Woods Romance! #shorts #kaitrump #celebs"
-    },
-    {
       "ts": "2026-11-17T00:36:23",
       "status": "ok",
       "video_id": "If9DndJOBKM",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "DcZUFsbSH08",
       "title": "Emma Watson Spotted Kissing a Stranger at Spa – Who Is He? #shorts #emmawatson"
+    },
+    {
+      "ts": "2026-12-06T23:01:34",
+      "status": "ok",
+      "video_id": "YksCFCkRJQk",
+      "title": "Marlyne Barrett’s Chicago Med shares tribute #shorts #marlynebarrettschicagomed"
     }
   ]
 }
