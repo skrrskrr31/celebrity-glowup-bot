@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-17T00:36:23",
-      "status": "ok",
-      "video_id": "If9DndJOBKM",
-      "title": "Hunger Games Sunrise Best Look #shorts #thehungergamessunriseonthereapingnewyork"
-    },
-    {
       "ts": "2026-11-17T23:42:45",
       "status": "ok",
       "video_id": "AItuyCCS1XQ",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "YksCFCkRJQk",
       "title": "Marlyne Barrett’s Chicago Med shares tribute #shorts #marlynebarrettschicagomed"
+    },
+    {
+      "ts": "2026-12-08T05:30:48",
+      "status": "ok",
+      "video_id": "ifmEcZr4asQ",
+      "title": "Brooks Nader Turns Heads in Miami Sheer Dress! #shorts #fashion #brooksnader"
     }
   ]
 }
