@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-18T23:15:05",
-      "status": "ok",
-      "video_id": "1MDXVW5Wdws",
-      "title": "Michele Reiners' daughter sells home crime site #shorts #michelereiners #crime"
-    },
-    {
       "ts": "2026-11-19T23:22:28",
       "status": "ok",
       "video_id": "ifu2wIj6JSg",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "tZUoiyoUyt4",
       "title": "Robert Downey Jr. Snubbed Simu Liu on Carpet #shorts #robertdowneyjr #celebrity"
+    },
+    {
+      "ts": "2026-12-10T06:31:11",
+      "status": "ok",
+      "video_id": "4s6IIHZx80Y",
+      "title": "Nicky Hilton's Lobster Salad Slip-Up Shocks Experts! #shorts #hownickyhilton"
     }
   ]
 }
