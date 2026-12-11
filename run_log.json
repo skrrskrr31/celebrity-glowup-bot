@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-19T23:22:28",
-      "status": "ok",
-      "video_id": "ifu2wIj6JSg",
-      "title": "Megyn Kelly Calls Leo DiCaprio a ‘Fat Slob’ on His Birthday! #shorts #megynkelly"
-    },
-    {
       "ts": "2026-11-20T22:53:43",
       "status": "ok",
       "video_id": "_mbbcxRAuK8",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "4s6IIHZx80Y",
       "title": "Nicky Hilton's Lobster Salad Slip-Up Shocks Experts! #shorts #hownickyhilton"
+    },
+    {
+      "ts": "2026-12-11T08:18:25",
+      "status": "ok",
+      "video_id": "6cZxs8DUc48",
+      "title": "Lady Gaga’s First Look Since Baby: She’s in The Witcher 4! #shorts #ladygaga"
     }
   ]
 }
