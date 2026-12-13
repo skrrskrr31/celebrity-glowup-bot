@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-21T21:58:34",
-      "status": "ok",
-      "video_id": "fwheWLi5veY",
-      "title": "Miley Cyrus & Maxx Morando's Sweet Wedding Rehearsal Reveal! #shorts #mileycyrus"
-    },
-    {
       "ts": "2026-11-22T22:15:59",
       "status": "ok",
       "video_id": "FQNufBay-Bc",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "HRomNs8qHUA",
       "title": "Marlyne Barrett’s Divorce Battle Before Chicago Med Death #shorts #chicagomed"
+    },
+    {
+      "ts": "2026-12-13T06:42:12",
+      "status": "ok",
+      "video_id": "2NykB2qX5mA",
+      "title": "Jamie Newton's Shocking End: The Untold Story #shorts #jamienewton #celebrity"
     }
   ]
 }
