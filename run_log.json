@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-22T22:15:59",
-      "status": "ok",
-      "video_id": "FQNufBay-Bc",
-      "title": "Sheila Mangubat’s Tragic End: What Really Happened? #shorts #dayfiancé"
-    },
-    {
       "ts": "2026-11-24T03:08:00",
       "status": "ok",
       "video_id": "KAmHzI45ALc",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "2NykB2qX5mA",
       "title": "Jamie Newton's Shocking End: The Untold Story #shorts #jamienewton #celebrity"
+    },
+    {
+      "ts": "2026-12-14T06:54:44",
+      "status": "ok",
+      "video_id": "-WTShkKGYUo",
+      "title": "Taylor Swift posts childhood pic for 37th birthday! #shorts #taylorswift #cute"
     }
   ]
 }
