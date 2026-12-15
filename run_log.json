@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-24T03:08:00",
-      "status": "ok",
-      "video_id": "KAmHzI45ALc",
-      "title": "Taylor Swift Called a ‘Bully’ by Former Classmate – #shorts #taylorswift"
-    },
-    {
       "ts": "2026-11-25T01:13:27",
       "status": "ok",
       "video_id": "GQLhmzL7mIk",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "-WTShkKGYUo",
       "title": "Taylor Swift posts childhood pic for 37th birthday! #shorts #taylorswift #cute"
+    },
+    {
+      "ts": "2026-12-15T13:07:39",
+      "status": "ok",
+      "video_id": "kIozGCN6W6I",
+      "title": "Megan Fox Drops Sex Secret After MGK Split! #shorts #celebrity #meganfox"
     }
   ]
 }
