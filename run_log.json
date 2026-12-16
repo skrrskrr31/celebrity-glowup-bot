@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-25T01:13:27",
-      "status": "ok",
-      "video_id": "GQLhmzL7mIk",
-      "title": "Halle Berry's Fight Over Son: Is He Safe? #shorts #halleberry #celebrity"
-    },
-    {
       "ts": "2026-11-26T00:48:42",
       "status": "ok",
       "video_id": "eh8BSH0Dh1s",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "kIozGCN6W6I",
       "title": "Megan Fox Drops Sex Secret After MGK Split! #shorts #celebrity #meganfox"
+    },
+    {
+      "ts": "2026-12-16T07:50:49",
+      "status": "ok",
+      "video_id": "-N6AoaD6Mv8",
+      "title": "Ghost Adventures' Aaron Goodwin’s Plot & Crazy Pay! #shorts #ghostadventures"
     }
   ]
 }
