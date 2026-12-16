@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-26T00:48:42",
-      "status": "ok",
-      "video_id": "eh8BSH0Dh1s",
-      "title": "Brad Pitt & Angelina Jolie End Court Fight—Surprise Settlement #shorts #bradpitt"
-    },
-    {
       "ts": "2026-11-27T00:55:05",
       "status": "ok",
       "video_id": "8vvCOkii-4I",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "-N6AoaD6Mv8",
       "title": "Ghost Adventures' Aaron Goodwin’s Plot & Crazy Pay! #shorts #ghostadventures"
+    },
+    {
+      "ts": "2026-12-16T23:18:33",
+      "status": "ok",
+      "video_id": "ecn4hyESJ58",
+      "title": "Khloé Kardashian Reveals Who Pays for Xmas Eve Bash! #shorts #khloékardashian"
     }
   ]
 }
