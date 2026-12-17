@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-27T00:55:05",
-      "status": "ok",
-      "video_id": "8vvCOkii-4I",
-      "title": "Teresa Giudice says celeb ID reveal was rude! #shorts #teresagiudice #gossip"
-    },
-    {
       "ts": "2026-11-28T00:19:24",
       "status": "ok",
       "video_id": "CXPlXRBPXWM",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "ecn4hyESJ58",
       "title": "Khloé Kardashian Reveals Who Pays for Xmas Eve Bash! #shorts #khloékardashian"
+    },
+    {
+      "ts": "2026-12-17T20:53:39",
+      "status": "ok",
+      "video_id": "Q8CT09bt5OQ",
+      "title": "Sharonda Cox betrayed the Helicopter Alliance? Find out! #shorts #sharondacox"
     }
   ]
 }
