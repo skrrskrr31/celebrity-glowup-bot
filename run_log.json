@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-11-28T22:39:47",
-      "status": "ok",
-      "video_id": "H0nKprJsnC8",
-      "title": "Kelly Osbourne: 'I was dead inside' after weight loss #shorts #kellyosbourne"
-    },
-    {
       "ts": "2026-11-29T22:58:03",
       "status": "ok",
       "video_id": "whHv3Q8Uyjo",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "T1w1iKWTrLk",
       "title": "Chad Lowe's Wife Fights to Save Daughter Fiona Untold Tragedy #shorts #chadlowes"
+    },
+    {
+      "ts": "2026-12-19T20:00:38",
+      "status": "ok",
+      "video_id": "8kvNdbh298o",
+      "title": "The Dark Price of Kardashian Fame: Lost Husbands & Friends? #shorts #Kardashians"
     }
   ]
 }
