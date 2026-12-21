@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-12-01T07:32:27",
-      "status": "ok",
-      "video_id": "c7WjmPAuSZ0",
-      "title": "JoJo Siwa’s holiday post after split with Chris Hughes 🌟 #shorts #jojosiwa"
-    },
-    {
       "ts": "2026-12-02T14:20:39",
       "status": "ok",
       "video_id": "VVkpShRU4u8",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "tVVus5g6YrE",
       "title": "Timothée Chalamet drops F‑bomb on SNL, warns AI risk #shorts #timothéechalamet"
+    },
+    {
+      "ts": "2026-12-21T23:23:26",
+      "status": "ok",
+      "video_id": "wvk975Djx_Q",
+      "title": "Cole Sprouse Spotted Dating Jessica Belkin at Snow Polo! #shorts #colesprouse"
     }
   ]
 }
