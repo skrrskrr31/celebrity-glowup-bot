@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-12-03T18:35:23",
-      "status": "ok",
-      "video_id": "a191vDqiRPw",
-      "title": "Carey Hart’s Raya Profile Shocked Pink! #shorts #celebrity #careyhartsraya"
-    },
-    {
       "ts": "2026-12-04T23:37:38",
       "status": "ok",
       "video_id": "jJjvd7lt7Oo",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "W52_HzHjsZM",
       "title": "Michael Bolton's personality change left grandson scared #shorts #michaelbolton"
+    },
+    {
+      "ts": "2026-12-23T21:44:48",
+      "status": "ok",
+      "video_id": "EhOwCZ0BMjI",
+      "title": "Nicola Peltz cuddles Brooklyn Beckham at Christmas—drama? #shorts #nicolapeltz"
     }
   ]
 }
