@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-12-04T23:37:38",
-      "status": "ok",
-      "video_id": "jJjvd7lt7Oo",
-      "title": "First Sight’s Train‑Wreck: Near‑Fatal Crash & Hearts 😱 #shorts #firstsight"
-    },
-    {
       "ts": "2026-12-05T22:54:34",
       "status": "ok",
       "video_id": "DcZUFsbSH08",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "EhOwCZ0BMjI",
       "title": "Nicola Peltz cuddles Brooklyn Beckham at Christmas—drama? #shorts #nicolapeltz"
+    },
+    {
+      "ts": "2026-12-24T21:46:02",
+      "status": "ok",
+      "video_id": "kwy_e7PHuaw",
+      "title": "Shaquille O’Neal’s son CALLS him out for DMing women! #shorts #shaquilleoneals"
     }
   ]
 }
