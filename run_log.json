@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-12-05T22:54:34",
-      "status": "ok",
-      "video_id": "DcZUFsbSH08",
-      "title": "Emma Watson Spotted Kissing a Stranger at Spa – Who Is He? #shorts #emmawatson"
-    },
-    {
       "ts": "2026-12-06T23:01:34",
       "status": "ok",
       "video_id": "YksCFCkRJQk",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "kwy_e7PHuaw",
       "title": "Shaquille O’Neal’s son CALLS him out for DMing women! #shorts #shaquilleoneals"
+    },
+    {
+      "ts": "2026-12-25T21:46:57",
+      "status": "ok",
+      "video_id": "YphhTqLM2nQ",
+      "title": "Jamie Foxx's Epic Christmas After Their New Baby! #shorts #jamiefoxx"
     }
   ]
 }
