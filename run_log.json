@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-12-08T05:30:48",
-      "status": "ok",
-      "video_id": "ifmEcZr4asQ",
-      "title": "Brooks Nader Turns Heads in Miami Sheer Dress! #shorts #fashion #brooksnader"
-    },
-    {
       "ts": "2026-12-09T02:14:43",
       "status": "ok",
       "video_id": "tZUoiyoUyt4",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "GKmBHa00uPg",
       "title": "Emma Watson's Christmas Reveal: New Career Milestone! #shorts #emmawatson"
+    },
+    {
+      "ts": "2026-12-27T21:13:23",
+      "status": "ok",
+      "video_id": "duUOUtPRxXk",
+      "title": "Nick Cannon goes Santa for kids & baby mamas! #shorts #nickcannon #Christmas"
     }
   ]
 }
