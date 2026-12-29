@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-12-10T06:31:11",
-      "status": "ok",
-      "video_id": "4s6IIHZx80Y",
-      "title": "Nicky Hilton's Lobster Salad Slip-Up Shocks Experts! #shorts #hownickyhilton"
-    },
-    {
       "ts": "2026-12-11T08:18:25",
       "status": "ok",
       "video_id": "6cZxs8DUc48",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "4fiieW5bNjo",
       "title": "Nick Cannon’s $2M Tax Debt EXPOSED While Raising 12 Kids! #shorts #nickcannons"
+    },
+    {
+      "ts": "2026-12-29T22:33:31",
+      "status": "ok",
+      "video_id": "KL6nNsFyrgY",
+      "title": "Elizabeth Holmes seeks to wipe 11‑year sentence #shorts #elizabethholmes #legal"
     }
   ]
 }
