@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-12-09T02:14:43",
-      "status": "ok",
-      "video_id": "tZUoiyoUyt4",
-      "title": "Robert Downey Jr. Snubbed Simu Liu on Carpet #shorts #robertdowneyjr #celebrity"
-    },
-    {
       "ts": "2026-12-10T06:31:11",
       "status": "ok",
       "video_id": "4s6IIHZx80Y",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "duUOUtPRxXk",
       "title": "Nick Cannon goes Santa for kids & baby mamas! #shorts #nickcannon #Christmas"
+    },
+    {
+      "ts": "2026-12-29T00:50:38",
+      "status": "ok",
+      "video_id": "4fiieW5bNjo",
+      "title": "Nick Cannon’s $2M Tax Debt EXPOSED While Raising 12 Kids! #shorts #nickcannons"
     }
   ]
 }
