@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-12-11T08:18:25",
-      "status": "ok",
-      "video_id": "6cZxs8DUc48",
-      "title": "Lady Gaga’s First Look Since Baby: She’s in The Witcher 4! #shorts #ladygaga"
-    },
-    {
       "ts": "2026-12-12T08:32:39",
       "status": "ok",
       "video_id": "HRomNs8qHUA",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "KL6nNsFyrgY",
       "title": "Elizabeth Holmes seeks to wipe 11‑year sentence #shorts #elizabethholmes #legal"
+    },
+    {
+      "ts": "2026-12-30T22:36:48",
+      "status": "ok",
+      "video_id": "PBx7h4EjbEE",
+      "title": "Milania Giudice's Turn After Arrest – Healing Now? #shorts #milaniagiudice"
     }
   ]
 }
