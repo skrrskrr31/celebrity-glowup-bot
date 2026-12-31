@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-12-12T08:32:39",
-      "status": "ok",
-      "video_id": "HRomNs8qHUA",
-      "title": "Marlyne Barrett’s Divorce Battle Before Chicago Med Death #shorts #chicagomed"
-    },
-    {
       "ts": "2026-12-13T06:42:12",
       "status": "ok",
       "video_id": "2NykB2qX5mA",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "PBx7h4EjbEE",
       "title": "Milania Giudice's Turn After Arrest – Healing Now? #shorts #milaniagiudice"
+    },
+    {
+      "ts": "2026-12-31T22:27:18",
+      "status": "ok",
+      "video_id": "YRlL9rA0mw0",
+      "title": "Kelly Osbourne's Emotional Church Visit with Kate Moss #shorts #kellyosbourne"
     }
   ]
 }
