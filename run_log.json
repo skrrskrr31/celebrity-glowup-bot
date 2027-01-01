@@ -2,12 +2,6 @@
   "bot": "celeb_news",
   "runs": [
     {
-      "ts": "2026-12-13T06:42:12",
-      "status": "ok",
-      "video_id": "2NykB2qX5mA",
-      "title": "Jamie Newton's Shocking End: The Untold Story #shorts #jamienewton #celebrity"
-    },
-    {
       "ts": "2026-12-14T06:54:44",
       "status": "ok",
       "video_id": "-WTShkKGYUo",
@@ -120,6 +114,12 @@
       "status": "ok",
       "video_id": "YRlL9rA0mw0",
       "title": "Kelly Osbourne's Emotional Church Visit with Kate Moss #shorts #kellyosbourne"
+    },
+    {
+      "ts": "2027-01-01T22:30:39",
+      "status": "ok",
+      "video_id": "X1P7hqMopEA",
+      "title": "Brittany Cartwright: Legally Single After Jax Split! #shorts #brittanycartwright"
     }
   ]
 }
